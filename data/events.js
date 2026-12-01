@@ -1,5 +1,5 @@
 /* 自動生成ファイル — 直接編集しないでください。
- * 生成: crawler/run.js   最終生成: 2026-11-30T02:28:01.692Z
+ * 生成: crawler/run.js   最終生成: 2026-12-01T09:44:27.658Z
  * 追加・修正・固定表示・除外は data/manual.json で行います。
  */
 window.EVENTS = [
@@ -20,22 +20,38 @@ window.EVENTS = [
     "organizer": "084-926-2649 事務局：公益社団法人 福山観光コンベンション協会"
   },
   {
-    "id": "2026-tomo-yatai-mura-autumn",
-    "name": "鞆の浦 屋台村 秋の陣",
+    "id": "20261016-1b328bd1ab",
+    "name": "福山南部 魅力発見 WESTERスタンプラリー",
     "area": "福山",
-    "date": "2026-11-01",
-    "dateText": "2026年11月1日(日)",
+    "date": "2026-10-16",
+    "dateText": "2026年10月16日〜2027年1月17日",
     "image": "",
-    "summary": "鞆の名店が港の広場に集結する一夜限りの屋台イベント。",
-    "description": "鞆の浦の飲食店や漁協が、鯛めし・保命酒・海鮮串などを提供する屋台村。常夜燈前の雁木広場を会場に、地元の太鼓演奏やランタン展示もあわせて行われます。",
-    "venue": "鞆の浦 常夜燈広場",
-    "address": "広島県福山市鞆町鞆",
-    "time": "15:00〜20:00",
-    "fee": "入場無料（飲食は有料）",
-    "organizer": "鞆の浦観光協会",
-    "sourceUrl": "https://example.com/fukuyama/tomo-yataimura",
-    "crawledAt": "2026-08-29",
-    "featured": false
+    "summary": "",
+    "description": "",
+    "sourceUrl": "https://dive-hiroshima.com/events/events-145404/",
+    "crawledAt": "2026-12-01",
+    "featured": false,
+    "endDate": "2027-01-17",
+    "venue": "■鞆の浦エリア 常夜燈、太田家住宅、福禅寺対潮楼、鞆てらす、沼名前神社、鞆の浦観光情報センター ■沼隈・内海エリア 阿伏兎観音、道の駅アリストぬまくま、クレセ…",
+    "address": "観光スポットの施設により異なる",
+    "time": "観光スポットの施設により異なる"
+  },
+  {
+    "id": "20261024-ffc5fe39dc",
+    "name": "道の駅びんご府中",
+    "area": "府中",
+    "date": "2026-10-24",
+    "dateText": "2026年10月24日〜2027年1月11日",
+    "image": "",
+    "summary": "",
+    "description": "",
+    "sourceUrl": "https://dive-hiroshima.com/events/events-146373/",
+    "crawledAt": "2026-12-01",
+    "featured": false,
+    "endDate": "2027-01-11",
+    "venue": "道の駅びんご府中",
+    "address": "広島県府中市府川町２３０−１",
+    "time": "17:00〜22:00"
   },
   {
     "id": "2026-onomichi-beccha-matsuri",
