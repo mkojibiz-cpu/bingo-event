@@ -1,5 +1,5 @@
 /* 自動生成ファイル — 直接編集しないでください。
- * 生成: crawler/run.js   最終生成: 2026-12-02T16:35:51.463Z
+ * 生成: crawler/run.js   最終生成: 2026-12-03T20:52:38.494Z
  * 追加・修正・固定表示・除外は data/manual.json で行います。
  */
 window.EVENTS = [
@@ -52,24 +52,6 @@ window.EVENTS = [
     "venue": "道の駅びんご府中",
     "address": "広島県府中市府川町２３０−１",
     "time": "17:00〜22:00"
-  },
-  {
-    "id": "2026-onomichi-beccha-matsuri",
-    "name": "尾道ベッチャー祭り",
-    "area": "尾道",
-    "date": "2026-11-03",
-    "dateText": "2026年11月1日(日)〜3日(火・祝)",
-    "image": "",
-    "summary": "鬼の面をつけた「ベタ・ソバ・ショーキー」が街を練り歩く奇祭。",
-    "description": "吉備津彦神社の祭礼。奇怪な面をかぶった三鬼神が「祝棒」や「ささら」で子どもを追いかけ回し、たたかれたり突かれたりすると賢く丈夫に育つと伝わります。獅子舞と太鼓屋台も市中を巡行します。",
-    "venue": "吉備津彦神社 および尾道市街地",
-    "address": "広島県尾道市東土堂町9-16",
-    "time": "10:00〜21:00頃（日により異なる）",
-    "fee": "無料",
-    "organizer": "ベッチャー祭り保存会",
-    "sourceUrl": "https://example.com/onomichi/beccha",
-    "crawledAt": "2026-08-31",
-    "featured": false
   },
   {
     "id": "2026-kannabe-honjin-kikka-ten",
