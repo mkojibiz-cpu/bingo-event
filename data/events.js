@@ -1,5 +1,5 @@
 /* 自動生成ファイル — 直接編集しないでください。
- * 生成: crawler/run.js   最終生成: 2026-12-07T02:17:00.264Z
+ * 生成: crawler/run.js   最終生成: 2026-12-08T06:59:50.862Z
  * 追加・修正・固定表示・除外は data/manual.json で行います。
  */
 window.EVENTS = [
@@ -52,24 +52,6 @@ window.EVENTS = [
     "venue": "道の駅びんご府中",
     "address": "広島県府中市府川町２３０−１",
     "time": "17:00〜22:00"
-  },
-  {
-    "id": "2026-kannabe-honjin-kikka-ten",
-    "name": "神辺本陣 菊花展",
-    "area": "神辺",
-    "date": "2026-11-08",
-    "dateText": "2026年11月8日(日)〜15日(日)",
-    "image": "",
-    "summary": "江戸時代の本陣建物を舞台にした菊愛好家の展示会。",
-    "description": "西国街道の宿場・神辺に残る旧本陣（県史跡）を会場に、地元菊花会が丹精した大輪・懸崖・盆栽仕立ての菊約200鉢を展示。土日は本陣内部の特別公開もあわせて行われます。",
-    "venue": "神辺本陣（旧尾道屋・本陣遺構）",
-    "address": "広島県福山市神辺町川北",
-    "time": "9:00〜16:00",
-    "fee": "大人200円 / 中学生以下無料",
-    "organizer": "神辺菊花会",
-    "sourceUrl": "https://example.com/kannabe/honjin-kikka",
-    "crawledAt": "2026-08-19",
-    "featured": false
   },
   {
     "id": "2026-fukuyama-city-marathon",
