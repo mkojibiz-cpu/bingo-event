@@ -1,24 +1,8 @@
 /* 自動生成ファイル — 直接編集しないでください。
- * 生成: crawler/run.js   最終生成: 2026-12-22T02:34:09.604Z
+ * 生成: crawler/run.js   最終生成: 2026-12-23T01:03:52.015Z
  * 追加・修正・固定表示・除外は data/manual.json で行います。
  */
 window.EVENTS = [
-  {
-    "id": "20260919-5bef79e210",
-    "name": "せとうちエレジー～福山沼隈半島体験博～」2026秋",
-    "area": "福山",
-    "date": "2026-09-19",
-    "dateText": "2026年9月19日〜2026年11月23日",
-    "image": "",
-    "summary": "",
-    "description": "",
-    "sourceUrl": "https://dive-hiroshima.com/events/events-140068/",
-    "crawledAt": "2026-10-01",
-    "featured": false,
-    "endDate": "2026-11-23",
-    "venue": "福山市南部・沼隈半島",
-    "organizer": "084-926-2649 事務局：公益社団法人 福山観光コンベンション協会"
-  },
   {
     "id": "20261016-1b328bd1ab",
     "name": "福山南部 魅力発見 WESTERスタンプラリー",
@@ -52,24 +36,6 @@ window.EVENTS = [
     "venue": "道の駅びんご府中",
     "address": "広島県府中市府川町２３０−１",
     "time": "17:00〜22:00"
-  },
-  {
-    "id": "2026-fukuyama-city-marathon",
-    "name": "福山シティマラソン2026",
-    "area": "福山",
-    "date": "2026-11-23",
-    "dateText": "2026年11月23日(月・祝)",
-    "image": "",
-    "summary": "福山城スタート・ゴールのフル/ハーフ/ファンラン。",
-    "description": "福山城公園を発着に市街地と芦田川沿いを走る市民マラソン。フルマラソン、ハーフ、10km、親子ペアの部を設定。沿道には応援ステージやエイドが並びます。エントリーは9月末まで。",
-    "venue": "福山城公園（発着）",
-    "address": "広島県福山市丸之内1丁目8",
-    "time": "8:30 スタート（種目により順次）",
-    "fee": "フル 6,000円 / ハーフ 5,000円 / 10km 4,000円 ほか",
-    "organizer": "福山シティマラソン実行委員会",
-    "sourceUrl": "https://example.com/fukuyama/city-marathon",
-    "crawledAt": "2026-09-01",
-    "featured": true
   },
   {
     "id": "2026-fukuyama-christmas-illumination",
